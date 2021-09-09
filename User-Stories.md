@@ -20,7 +20,7 @@ This page contains the User Stories for Snail Mail as requested by the customer.
        - Unauthorized user navigates to site
        - Unauthorized user enters invalid login credentials
        - Unauthorized user notified of failed login asked to verify credentials or to create new account
-     > Scenario #3
+     *  Scenario #3
        - New User navigates to site
        - New User clicks on create account 
        - New User redirected to registration 
@@ -31,7 +31,18 @@ This page contains the User Stories for Snail Mail as requested by the customer.
 
 # User Story II
 ## Email Composition , Editing, and Sending
-### Priority : High
+### Priority: High
 ### Size: Large
 ### Description :  User should be able to compose and send emails using the client
 
+# User Story III
+## Searching and Forwarding
+### Priority: High
+### Size: Large
+### Description: User should be able to search and forward email
+
+# User Story IV
+## Send Attachments
+### Priority: High 
+### Size: Large 
+### Description: User should be able to send attachments along with emails
