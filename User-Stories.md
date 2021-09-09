@@ -10,6 +10,7 @@ This page contains the User Stories for Snail Mail as requested by the customer.
 ## User Authentication
 ### Priority : High
 ### Size : Large 
+### Description: User is able to navigate to the application, enter their credentials, and access their email
 
      * Scenario #1
        1. User navigates to site
@@ -28,7 +29,9 @@ This page contains the User Stories for Snail Mail as requested by the customer.
        - New User enters login credentials
        - New User is brought to homepage displaying their 
 
-
-  
-
+# User Story II
+## Email Composition , Editing, and Sending
+### Priority : High
+### Size: Large
+### Description :  User should be able to compose and send emails using the client
 
