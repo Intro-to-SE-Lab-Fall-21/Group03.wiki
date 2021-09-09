@@ -58,12 +58,12 @@ This page contains the User Stories for Snail Mail as requested by the customer.
 ### Priority: High 
 ### Size: Large 
 ### Description: User should be able to send attachments along with emails
-   > Scenario #1
-     >  * User is redirected to homepage after successful login 
-     >  * User clicks on "compose email" or "new email"
-     >  * User composes email
-     >  * User clicks "add attachment"
-     >  * User browses through local disk for attachment 
-     >  * User confirms attachment to add
-     >  * User's attachment is added to email being edited
-     User sends email to recipient with attachments included
+    * Scenario #1
+      - User is redirected to homepage after successful login 
+      - User clicks on "compose email" or "new email"
+      - User composes email
+      - User clicks "add attachment"
+      - User browses through local disk for attachment 
+      - User confirms attachment to add
+      - User's attachment is added to email being edited
+      - User sends email to recipient with attachments included
