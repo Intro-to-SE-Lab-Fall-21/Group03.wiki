@@ -11,11 +11,10 @@ This page contains the User Stories for Snail Mail as requested by the customer.
 ### Priority : High
 ### Size : Large 
 ### Description: User is able to navigate to the application, enter their credentials, and access their email
-
      * Scenario #1
-       1. User navigates to site
-       2. User enters login credentials ( username and password)
-       3. User is brought to homepage displaying their emails 
+       - User navigates to site
+       - User enters login credentials ( username and password)
+       - User is brought to homepage displaying their emails 
      * Scenario #2 
        - Unauthorized user navigates to site
        - Unauthorized user enters invalid login credentials
@@ -34,15 +33,37 @@ This page contains the User Stories for Snail Mail as requested by the customer.
 ### Priority: High
 ### Size: Large
 ### Description :  User should be able to compose and send emails using the client
+    * Scenario #1
+      - User redirected to homepage after successful login
+      - User clicks "Compose Email" or "New Email"
+      - User has access to edit window or edit email sub-screen is displayed
+      - User composes email
+      - User clicks send email
+      - User's composed email is sent to intended recipient
 
 # User Story III
 ## Searching and Forwarding
 ### Priority: High
 ### Size: Large
 ### Description: User should be able to search and forward email
+    * Scenario #1
+     - User is redirected to homepage after successful login 
+     - User clicks on search bar
+     - User types keywords into search bar
+     - User clicks search 
+     - User's search results are displayed with emails that match the keywords
 
 # User Story IV
 ## Send Attachments
 ### Priority: High 
 ### Size: Large 
 ### Description: User should be able to send attachments along with emails
+   > Scenario #1
+     >  * User is redirected to homepage after successful login 
+     >  * User clicks on "compose email" or "new email"
+     >  * User composes email
+     >  * User clicks "add attachment"
+     >  * User browses through local disk for attachment 
+     >  * User confirms attachment to add
+     >  * User's attachment is added to email being edited
+     User sends email to recipient with attachments included
