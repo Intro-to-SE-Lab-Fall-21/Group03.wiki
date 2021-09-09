@@ -5,12 +5,17 @@ This page contains the User Stories for Snail Mail as requested by the customer.
 >  As a User, I should be able to search and forward emails to other users
 >  As a User, I should be able to send attachments such as images and files along with an email
 
-Feature : User Login to Account
-     > Scenario #1
-       - User navigates to site
-       - User enters login credentials ( username and password)
-       - User is brought to homepage displaying their emails 
-     > Scenario #2 
+
+# User Story I
+## User Authentication
+### Priority : High
+### Size : Large 
+
+     * Scenario #1
+       1. User navigates to site
+       2. User enters login credentials ( username and password)
+       3. User is brought to homepage displaying their emails 
+     * Scenario #2 
        - Unauthorized user navigates to site
        - Unauthorized user enters invalid login credentials
        - Unauthorized user notified of failed login asked to verify credentials or to create new account
