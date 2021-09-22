@@ -8,8 +8,9 @@
      * Updated README.md
      * Created Meetings and User Stories pages in Wiki
      * Finished SRS Documentation
-### September 10th, 20121 SCRUM (1:35pm to 2:10pm):
+### September 10th, 2021 SCRUM (1:35pm to 2:10pm):
      * Created issues for user stories
      * Began review on user documentation
      * Created issues for reviewing material for Sprint 1
      * Closed issue for finished documentation
+### September 22nd, 2021 SCRUM (3:35pm
