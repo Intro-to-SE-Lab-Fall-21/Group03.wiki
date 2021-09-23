@@ -13,4 +13,6 @@
      * Began review on user documentation
      * Created issues for reviewing material for Sprint 1
      * Closed issue for finished documentation
-### September 22nd, 2021 SCRUM (3:35pm
+### September 22nd, 2021 SCRUM (3:35pm t0 4:35pm)
+     * Created Class Diagrams
+     * Created Sequence Diagrams
