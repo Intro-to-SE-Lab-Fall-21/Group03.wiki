@@ -1,4 +1,4 @@
-This page contains the User Stories for Snail Mail as requested by the customer.The following are main functionalities that must be implemented upon delivery.
+This page contains the User Stories for Snail Mail as requested by the customer. The following are the main functionalities that must be implemented upon delivery.
 
 >  * As a User, I should be able to login to my account to access my email
 >  * As a User, I should be able to compose, edit, and send email to other users
@@ -29,17 +29,17 @@ This page contains the User Stories for Snail Mail as requested by the customer.
        - New User is brought to homepage displaying their 
 
 # User Story II
-## Email Composition , Editing, and Sending
+## Email Composition, Editing, and Sending
 ### Priority: High
 ### Size: Large
-### Description :  User should be able to compose and send emails using the client
+### Description: User should be able to compose and send emails using the client
     * Scenario #1
       - User redirected to homepage after successful login
       - User clicks "Compose Email" or "New Email"
       - User has access to edit window or edit email sub-screen is displayed
       - User composes email
       - User clicks send email
-      - User's composed email is sent to intended recipient
+      - User's composed email is sent to the intended recipient
 
 # User Story III
 ## Searching and Forwarding
@@ -52,7 +52,15 @@ This page contains the User Stories for Snail Mail as requested by the customer.
      - User types keywords into search bar
      - User clicks search 
      - User's search results are displayed with emails that match the keywords
-
+    * Scenario #2
+     - User is redirected to homepage after successful login 
+     - User clicks on search bar
+     - User types keywords into search bar
+     - User clicks search 
+     - User's search results are displayed with emails that match the keywords
+     - User selects an email
+     - User forwards the selected email
+     
 # User Story IV
 ## Send Attachments
 ### Priority: High 
