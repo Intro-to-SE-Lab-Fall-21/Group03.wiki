@@ -13,10 +13,10 @@
      * Began review on user documentation
      * Created issues for reviewing material for Sprint 1
      * Closed issue for finished documentation
-### September 22nd, 2021 SCRUM (3:35pm to 4:35pm)
+### September 22nd, 2021 SCRUM (3:35pm to 4:35pm):
      * Created Class Diagrams
      * Created Sequence Diagrams
-### September 28th, 2021 SCRUM (8:30pm to 9:30pm)
+### September 28th, 2021 SCRUM (8:30pm to 9:30pm):
      * Closed issues that were complete
      * Pull request on development code for login page
      * Created issues for designing pages for User Story I
