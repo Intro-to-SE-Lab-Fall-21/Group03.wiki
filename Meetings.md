@@ -15,8 +15,9 @@
      * Closed issue for finished documentation
 ### September 22nd, 2021 SCRUM (3:35pm to 4:35pm):
      * Created Class Diagrams
-     * Created Sequence Diagrams
-### September 28th, 2021 SCRUM (8:30pm to 9:30pm):
-     * Closed issues that were complete
-     * Pull request on development code for login page
+     * Created Sequence Diagrams for User Stories
+### September 28th, 2021 SCRUM (8:30pm to 11:00pm):
+     * Closed issues related to researching Flask,Firebase,and Docker
+     * Closed pull request for basic application layout
      * Created issues for designing pages for User Story I
+
