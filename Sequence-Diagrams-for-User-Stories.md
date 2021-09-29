@@ -1,5 +1,5 @@
 # User Story I
-
+[Sequence Diagram](https://drive.google.com/file/d/12GpOIXyWpr-miCsdh9aQUF3d-EEaWZ5U/view?usp=sharing)
 
 # User Story II
 [Sequence Diagram](https://drive.google.com/file/d/1Q93F_7m_EIRPLqyqxl2NUE5HoKFlTJ0Y/view?usp=sharing)
