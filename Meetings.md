@@ -1,3 +1,4 @@
+### SPRINT 1
 ### September 7th ,2021 SCRUM (3:05pm to 5:00pm):
      * Began work on SRS document 
      * Setup Project within GitHub for task tracking
@@ -13,11 +14,16 @@
      * Began review on user documentation
      * Created issues for reviewing material for Sprint 1
      * Closed issue for finished documentation
+### SPRINT 2
 ### September 22nd, 2021 SCRUM (3:35pm to 4:35pm):
      * Created Class Diagrams
      * Created Sequence Diagrams for User Stories
 ### September 28th, 2021 SCRUM (8:30pm to 11:00pm):
-     * Closed issues related to researching Flask,Firebase,and Docker
+     * Closed issues related to researching Flask, Firebase, and Docker
      * Closed pull request for basic application layout
      * Created issues for designing pages for User Story I
+     * Created and assigned issues
+### October 1, 2021 SCRUM (2:00pm to 3:00pm):
+     * Worked on styling issues
+     * Wrapped up Sprint 2
 
