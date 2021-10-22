@@ -22,8 +22,16 @@
      * Closed issues related to researching Flask, Firebase, and Docker
      * Closed pull request for basic application layout
      * Created issues for designing pages for User Story I
-     * Created and assigned issues
+     * Created and assigned issues for rest of Sprint 2
 ### October 1, 2021 SCRUM (2:00pm to 3:00pm):
      * Worked on styling issues
      * Wrapped up Sprint 2
-
+### SPRINT 3
+### October 13, 2021 SCRUM (6:00pm to 7:00pm):
+     * Created and assigned issues for Sprint 3
+     * Decided to no longer use Firebase
+     * Decided how to implement testing
+### October 21, 2021 SCRUM (8:00pm to 9:00pm):
+     * Completed Test Plan
+     * Implemented integration testing
+     * Completed Sprint 3
